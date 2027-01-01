@@ -1,0 +1,55 @@
+* {
+    box-sizing: border-box;
+}
+ 
+body {
+    margin: 20px;
+    font-family: Arial, sans-serif;
+    color: #07175f;
+    background: #f0f7fa;
+}
+ 
+h1, h2 {
+    color: #0a56ac;
+}
+ 
+.highlight {
+    color: #1485e2;
+    font-weight: bold;
+}
+ 
+#accueil {
+    padding: 40px 20px;
+    margin: 10px 10px;
+}
+ 
+nav a {
+    text-decoration: bold;
+    color: #ffffff;
+}
+nav a {
+    padding: 10px 14px;
+    border-radius: 6px;
+}
+ 
+nav a:hover {
+    background: #dceeff;
+    color: #075da8;
+}
+ 
+nav a:focus-visible {
+    outline: 3px solid #f4a261;
+    outline-offset: 3px;
+}
+ 
+.offer > p {
+    font-weight: bold;
+}
+.reservation-btn:hover {
+    background-color: rgb(28, 102, 199);
+    color: rgb(255, 255, 255);
+}
+.site-nav {
+    background-color: #00408a;
+    padding: 15px;
+}
