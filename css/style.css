@@ -152,3 +152,14 @@ nav a:focus-visible {
     background: #ffffff;
     border-radius: 12px;
 }
+.destinations-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+ 
+.destination-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
