@@ -95,3 +95,30 @@ nav a:focus-visible {
 .hidden {
     display: none;
 }
+.destination-card {
+    position: relative;
+}
+ 
+.badge-popular {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #f4a261;
+    color: #17202a;
+    padding: 6px 10px;
+    border-radius: 20px;
+}
+ .badge-nouveau {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #f4a361;
+    color: #17202a;
+    padding: 6px 10px;
+    border-radius: 20px;
+}
+.site-nav {
+    position: sticky;
+    top: 230px;
+    z-index: 100;
+}
