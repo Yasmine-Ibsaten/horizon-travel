@@ -10,14 +10,19 @@
 <body>
     <header>
     <h1>Horizon Travel</h1>
-    <nav>
-        <a href="#accueil">Accueil</a>
-        <a href="#destinations">Destinations</a>
-        <a href="#contact">Contact</a>
+    <p class="notice">
+    Bienvenue sur notre site !
+</p>
+        <nav class="site-nav">
+    <a href="#accueil">Accueil</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#circuits">Circuits</a>
+    <a href="#contact">Contact</a>
+    <a href="#reservation" class="btn-reservation">Réserver</a>
     </nav>
+</p>
 </header>
 <main>
-
     <section id="accueil">
         <h2>Voyagez autrement</h2>
         <p>Des expériences qui vous ressemblent.</p>
@@ -26,7 +31,7 @@
     <h2>Nos prochaines aventures</h2>
     <section>
     <h2>Pourquoi voyager avec nous ?</h2>
-    <p>Nous préparons des voyages <strong>sur mesure</strong>.</p>
+    <p class="highlight">Nous préparons des voyages <strong>sur mesure</strong>.</p>
     <p>Notre équipe vous accompagne <em>avant et pendant</em> votre séjour.</p>
     <p>Nous vous proposons des destinations <strong>exotiques</strong> et <strong>inoubliables</strong>.</p>
     <p>Nous vous garantissons un <em>excellent rapport qualité-prix</em>.</p>
@@ -34,9 +39,9 @@
     <p>Nous nous engageons à fournir un service de <strong>qualité supérieure</strong> à tous nos clients.</p>
     <p>Nous nous engageons à <em>respecter l'environnement</em> et à promouvoir le tourisme durable.</p>
 <section id="destinations">
-
     <h2>Destination à découvrir</h2>
-
+    <div class="destination-card">
+        <span class="badge-popular">Populaire</span>
     <img src="assets/images/Tunisie.jpg"
          alt="Paysage de la côte tunisienne"
          width="600">
@@ -47,17 +52,19 @@
             Découvrir la Tunisie
         </a>
     </p>
-
+       </div>
+       <div class="destination-card">
+     <span class="badge-nouveau">Nouveau</span>
     <img src="assets/images/paris.jpeg"
          alt="Vue de la tour Eiffel à Paris"
          width="600">
-
     <p>
         <a href="https://parisjetaime.com/"
            target="_blank" rel="noopener">
             Découvrir Paris
         </a>
     </p>
+   </div>
 </section>
 <p>
         <a href="#destinations">Voir les destinations</a>
@@ -77,7 +84,6 @@
         <li>Envoyer une demande</li>
         <li>Confirmer la réservation</li>
     </ol>
- 
     <div class="offer">
         <h3>Offre spéciale</h3>
         <p>-10 % sur les circuits sélectionnés.</p>
@@ -102,6 +108,24 @@
         <source src="assets/video/travel.mp4" type="video/mp4">
         Votre navigateur ne supporte pas la vidéo.
     </video>
+</section>
+<section class="features">
+
+    <div class="feature">
+        <h3>Voyages organisés</h3>
+        <p>Nous organisons vos voyages pour vous.</p>
+    </div>
+
+    <div class="feature">
+        <h3>Assistance</h3>
+        <p>Nous sommes disponibles pour vous aider.</p>
+    </div>
+
+    <div class="feature">
+        <h3>Réservation</h3>
+        <p>Réservez votre voyage facilement.</p>
+    </div>
+
 </section>
 <section id="contact">
 </section>

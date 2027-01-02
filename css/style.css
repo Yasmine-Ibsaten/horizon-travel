@@ -136,3 +136,19 @@ nav a:focus-visible {
     align-items: center;
     gap: 18px;
 }
+.features {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    align-content: space-between;
+    gap: 20px;
+}
+ 
+.feature {
+    flex: 1 1 220px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+}
