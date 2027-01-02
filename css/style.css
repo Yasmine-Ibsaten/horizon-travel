@@ -122,3 +122,17 @@ nav a:focus-visible {
     top: 230px;
     z-index: 100;
 }
+.site-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 16px 5%;
+    flex-wrap: wrap;
+}
+ 
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
