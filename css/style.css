@@ -53,3 +53,33 @@ nav a:focus-visible {
     background-color: #00408a;
     padding: 15px;
 }
+.destination-card {
+    width: 720px;
+    padding: 18px;
+    border: 1px solid #2469b3;
+    margin: 16px;
+    border-radius: 20px;
+    background: rgb(86, 146, 202);
+    box-shadow: 0 4px 10px rgb(43, 139, 218);
+}
+ 
+.destination-card h3 {
+    font-size: 20px;
+    line-height: 1.3;
+}
+ 
+.destination-card p {
+    line-height: 1.6;
+    letter-spacing: 0.2px;
+     font-size: 1.25rem;
+}
+ 
+.price {
+    font-weight: bold;
+    color: #0877d1;
+}
+.destination-card img {
+    width: 100%;
+     border-radius: 20px;
+
+}
